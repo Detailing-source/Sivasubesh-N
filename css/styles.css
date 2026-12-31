@@ -384,26 +384,45 @@ a {
   border-radius: 14px;
 }
 
+.format-standard {
+  margin: 0.85rem 0 0;
+}
+
+.format-standard span {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 0.95rem;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.format-note {
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
 .format-chips {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
-  margin: 0.8rem 0 0;
+  gap: 0.4rem;
+  margin: 0.55rem 0 0;
   padding: 0;
 }
 
 .format-chips li {
-  padding: 0.35rem 0.7rem;
+  padding: 0.22rem 0.6rem;
   border-radius: 999px;
-  background: var(--navy);
-  color: var(--white);
-  font-weight: 700;
-  font-size: 0.95rem;
-}
-
-.format-chips li:nth-child(even) {
-  background: #0a4f86;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--navy);
+  font-weight: 600;
+  font-size: 0.88rem;
 }
 
 .purpose-grid {
