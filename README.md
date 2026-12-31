@@ -1,15 +1,13 @@
 # Absolute Engineering Services
 
-Overview website for Absolute Engineering Services.
+Static website for Absolute Engineering Services. GitHub Pages can serve it from the root of the `main` branch.
 
 ## Enquiry form
 
-The enquiry form posts to `/api/enquiry`. The server forwards a valid enquiry to Web3Forms. The Web3Forms access key is read from the `WEB3FORMS_ACCESS_KEY` environment variable and is not included in the page. The destination inbox is configured in the Web3Forms account, not in the page.
+The enquiry form posts to `https://api.web3forms.com/submit`. The Web3Forms access key is a public client-side key in a hidden form field. The destination inbox is configured in the Web3Forms account, not in the page.
 
 ## Local preview
 
 ```bash
-npm start
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
-
-The site listens on port 3000 unless `PORT` is set.

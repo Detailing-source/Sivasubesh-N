@@ -49,17 +49,25 @@
       return;
     }
 
+    const accessKey = form.access_key.value.trim();
+    if (!accessKey) {
+      showStatus("The enquiry form is not connected yet. Please try again later.", "error");
+      return;
+    }
+
     const button = form.querySelector('button[type="submit"]');
     button.disabled = true;
     showStatus("Sending…", "pending");
 
     const payload = {
+      access_key: accessKey,
+      subject: form.subject.value,
+      from_name: "Absolute Engineering Services website",
       name: form.name.value.trim(),
       company: form.company.value.trim(),
       email: form.email.value.trim(),
       country: form.country.value,
       message: form.message.value.trim(),
-      company_website: honeypot ? honeypot.value.trim() : "",
     };
 
     try {
